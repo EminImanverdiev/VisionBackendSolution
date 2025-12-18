@@ -1,0 +1,6 @@
+@VisionBackend_HostAddress = http://localhost:5037
+
+GET {{VisionBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
